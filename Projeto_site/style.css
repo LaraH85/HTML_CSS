@@ -1,0 +1,59 @@
+:root{
+    --cores-background: #0E0E10;
+    --cores-base: #63636E;
+    --teste: #C9C9D2;
+    --cores-letras: #F2F2F5;
+    --cor-final: #C82A4C;
+}
+
+header{
+    padding: 30px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    min-height: 100vh;
+
+    font-size: 30px;
+    display: flex; 
+    align-items: center;
+    gap: 50px;
+    color: white;
+    padding: 40px 6%;
+}
+
+.logo img{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.conteudo{
+    position: relative;
+    z-index: 1;
+}
+
+body{
+    background-color: var(--cores-background);
+    color: var(--teste);
+    
+}
+
+.final{
+    color: var(--cor-final);
+    background-color: var(--cores-background);
+
+}
+
+.nome{
+    color: var(--cores-letras);
+}
