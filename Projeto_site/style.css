@@ -6,40 +6,10 @@
     --cor-final: #C82A4C;
 }
 
-header{
-    padding: 30px 6%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
 .logo{
-    background-size: cover;
-    background-position: center;
-    position: relative;
-    overflow: hidden;
-    min-height: 100vh;
-
-    font-size: 30px;
-    display: flex; 
-    align-items: center;
-    gap: 50px;
-    color: white;
-    padding: 40px 6%;
-}
-
-.logo img{
-    position: absolute;
-    inset: 0;
     width: 100%;
-    height: 100%;
-    object-fit: cover;
-    z-index: 0;
-}
-
-.conteudo{
-    position: relative;
-    z-index: 1;
+    max-width: 500px;
+    margin: auto;
 }
 
 body{
@@ -48,12 +18,17 @@ body{
     
 }
 
+main h1{
+    align-items: center;
+}
+
 .final{
     color: var(--cor-final);
     background-color: var(--cores-background);
-
+    align-items: center;
 }
 
 .nome{
     color: var(--cores-letras);
+
 }
