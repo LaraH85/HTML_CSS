@@ -4,16 +4,24 @@
     --teste: #C9C9D2;
     --cores-letras: #F2F2F5;
     --cor-final: #C82A4C;
+    --cor-vemelho-escuro: #4e0009;
 }
 
 .logo{
     width: 100%;
-    max-width: 900px;
-    margin: auto;
+    
 }
 
+.logo-banner{
+    position: relative;
+    width: 100%;
+    height: 550px;
+    overflow: hidden;
+}
+
+
 body{
-    background-color: var(--cores-background);
+    background: var(--cor-vemelho-escuro);
     color: var(--teste);
 }
 
