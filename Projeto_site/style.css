@@ -5,11 +5,19 @@
     --cores-letras: #F2F2F5;
     --cor-final: #C82A4C;
     --cor-vemelho-escuro: #4e0009;
+    --cor-dourado: #d3af37;
 }
 
-.logo{
-    width: 100%;
-    
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: var(--cores-background);
+    color: var(--teste);
+    font-family: Arial, sans-serif;
 }
 
 .logo-banner{
@@ -19,23 +27,150 @@
     overflow: hidden;
 }
 
+.logo-banner video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
 
-body{
-    background: var(--cor-vemelho-escuro);
+.video-sombra{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 180px;
+
+    background: linear-gradient(to bottom,transparent 0%, rgba(8,8,8,0.5) 50%,
+    #0E0E10 100%);
+
+    z-index: 1;
+    pointer-events: none;
+}
+
+.logo-michael{
+    position: absolute;
+    left: 40px;
+    z-index: 2;
+}
+
+.nome-michael{
+    text-align: center;
+    margin: 30px 0 60px;
+}
+
+.nome-michael a{
     color: var(--teste);
+    text-decoration: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.nome-michael h1{
+    font-size: 55px;
+    letter-spacing: 5px;
+    text-decoration: uppercase;
+}
+
+.conteudo{
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.imagem-esquerda{
+    flex-direction: row;
+}
+
+.conteudo h2{
+    font-size: 30px;
+    text-align: center;
+    margin: 70px 0 35px;
+    letter-spacing: 1px;
+}
+
+.conteudo h2 div{
+    font-size: 17px;
+    color: var(--cor-final);
+    margin-top: 10px;
+}
+
+.conteudo h3{
+    font-size: 23px;
+    margin: 40px 0 20px;
+    color: var(--cor-dourado);
+}
+
+.conteudo img{
+    max-width: 100%;
+    height: auto;
+    margin: 25px auto;
+}
+
+.conteudo img:not(.logo-michaelimg){
+    width: 350px;
+}
+
+.conteudo p{
+    font-size: 17px;
+    line-height: 1.9;
+    color: var(--cores-letras);
+    margin: 20px 0;
+    text-align: justify;
+}
+
+.video-destaque {
+    display: block;
+    width: 90%;
+    max-width: 1000px;
+    height: auto;
+    margin: 50px auto;
+    border-radius: 20px;
+}
+
+footer{
+    margin-top: 100px;
+    padding: 30px;
+    text-align: center;
+    background-color: var(--cores-base);
 }
 
 main h1{
     align-items: center;
 }
 
-.final{
-    color: var(--cor-final);
-    background-color: var(--cores-background);
-    align-items: center;
+.final p{
+    color: var(--teste);
+    font-size: 14px;
+    text-align: center;
 }
 
-.nome{
+.nome {
     color: var(--cores-letras);
+    font-weight: bold;
+}
 
+@media (max-width: 768px){
+    .logo-banner{
+        height: 280px;
+    }
+    .logo-michael{
+        left: 15px;
+    }
+    .logo-michael img{
+        height: 100px;
+    }
+    .nome-michael h1{
+        font-size: 30px;
+    }
+    .conteudo{
+        width: 92%;
+    }
+    .conteudo h2{
+        font-size: 23px;
+    }
+    .conteudo h3{
+        font-size: 20px;
+    }
+    .video-destaque {
+        width: 100%;
+    }
 }
