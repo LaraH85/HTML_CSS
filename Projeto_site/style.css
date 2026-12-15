@@ -3,7 +3,7 @@
     --cores-base: #63636E;
     --teste: #C9C9D2;
     --cores-letras: #F2F2F5;
-    --cor-final: #C82A4C;
+    --cor-final: #b60015;
     --cor-vemelho-escuro: #4e0009;
     --cor-dourado: #d3af37;
 }
@@ -76,8 +76,19 @@ body{
     margin: auto;
 }
 
-.imagem-esquerda{
-    flex-direction: row;
+.botão-historia{
+    margin-top: 25;
+}
+
+.botão-historia button{
+    border: none;
+    border-radius: 35px;
+    color: var(--cores-letras);
+    background-color: var(--cor-final);
+    padding: 25px 22px;
+    font-size: 15px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    cursor: pointer;
 }
 
 .conteudo h2{
@@ -98,11 +109,104 @@ body{
     margin: 40px 0 20px;
     color: var(--cor-dourado);
 }
+.imagem-esquerda {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 50px 0;
+}
+
+.imagem-esquerda img {
+    width: 350px;
+    height: auto;
+}
+
+.album-texto {
+    flex: 1;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.album-direita {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin: 50px 0;
+}
+
+/* Caixa do texto */
+.texto-thriller {
+    flex: 1;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+/* Título */
+.texto-thriller h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.video-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 80px;
+}
+
+.fotos-albuns {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+}
+
+.fotos-albuns img {
+    width: 30%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 25px;
+
+    animation: flutuar 3s ease-in-out infinite;
+    transition: transform 0.4s ease;
+}
+
+@keyframes flutuar {
+    0%, 100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -15px;
+    }
+}
+
+.fotos-albuns img:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.fotos-albuns img:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.fotos-albuns img:hover {
+    transform: scale(1.08);
+    filter: brightness(1.15);
+}
 
 .conteudo img{
     max-width: 100%;
     height: auto;
     margin: 25px auto;
+    border-radius: 50px;
+}
+
+.michael-pose{
+    background-color: #4e0009;
 }
 
 .conteudo img:not(.logo-michaelimg){
@@ -125,6 +229,7 @@ body{
     margin: 50px auto;
     border-radius: 20px;
 }
+
 
 footer{
     margin-top: 100px;
