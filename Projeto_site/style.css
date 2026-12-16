@@ -78,17 +78,25 @@ body{
 
 .botão-historia{
     margin-top: 25;
+    text-align: center;
 }
 
 .botão-historia button{
     border: none;
     border-radius: 35px;
     color: var(--cores-letras);
+
     background-color: var(--cor-final);
     padding: 25px 22px;
     font-size: 15px;
+    align-items: center;
+
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     cursor: pointer;
+}
+
+.teste-albuns{
+    text-align: center;
 }
 
 .conteudo h2{
@@ -210,7 +218,7 @@ body{
 }
 
 .conteudo img:not(.logo-michaelimg){
-    width: 350px;
+    width: 250px;
 }
 
 .conteudo p{
@@ -230,6 +238,41 @@ body{
     border-radius: 20px;
 }
 
+.carrosel{
+    margin-top: 50px;
+    overflow: hidden;
+    width: 100%;
+}
+
+.albuns-movimento{
+    display: flex;
+    gap: 15px;
+    width: max-content;
+
+    animation: passarAlbuns 20s linear infinite;
+}
+
+.albuns-movimento img{
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius:30px;
+
+    flex-shrink: 0;
+}
+
+@keyframes passarAlbuns{
+    from {
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-50%);
+    }
+}
+
+.albuns-movimento:hover{
+    animation-play-state: paused;
+}
 
 footer{
     margin-top: 100px;
